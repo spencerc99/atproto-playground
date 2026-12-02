@@ -1,0 +1,13 @@
+name = "everycolor-bsky"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["0 */3 * * *"] # every three hours (UTC)
+
+[observability]
+enabled = true
+
+# Secrets (set with `npx wrangler secret put <NAME>`):
+#   BSKY_USERNAME  e.g. colors.bsky.social
+#   BSKY_PASSWORD  a Bluesky app password
